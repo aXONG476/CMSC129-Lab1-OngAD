@@ -32,6 +32,11 @@ app.get("/", (req, res) => {
 // Task Routes
 app.use("/api/tasks", require("./routes/taskRoutes"));
 
+app.use("/api/ai", require("./routes/aiOllama"));
+
+//const aiOllama = require("./routes/aiOllama");
+//app.use("/api/ai", aiOllama);
+
 // =======================
 // Server Start
 // =======================
